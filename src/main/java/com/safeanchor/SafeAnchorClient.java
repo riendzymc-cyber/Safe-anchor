@@ -24,7 +24,7 @@ public class SafeAnchorClient implements ClientModInitializer {
 
     private enum Step { IDLE, PLACE, CHARGE, SHIELD, FINISH }
 
-    private static final int DELAY = 1;
+    private static final int DELAY = 2;
     private static final double REACH = 4.5;
 
     private static KeyBinding toggleKey;
