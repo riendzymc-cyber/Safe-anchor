@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "safeanchor",
+  "version": "${version}",
+  "name": "Safe Anchor",
+  "description": "Satu tombol: pasang anchor, isi glowstone, pasang blok pelindung, lalu ledakkan.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.safeanchor.SafeAnchorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
